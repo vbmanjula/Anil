@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anil Kumar Myathri | KAV Election 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .hero-gradient {
+        background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+      }
+      .step-card {
+        transition: all 0.3s ease;
+      }
+      /* Language visibility logic */
+      [lang="de"] {
+        display: none;
+      }
+      body.lang-de [lang="en"] {
+        display: none;
+      }
+      body.lang-de [lang="de"] {
+        display: block;
+      }
+      /* Button styling */
+      .lang-btn {
+        cursor: pointer;
+        transition: all 0.2s;
+        border: 1px solid #cbd5e1;
+      }
+      .lang-btn.active {
+        background-color: #1e3a8a;
+        color: white;
+        border-color: #1e3a8a;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 font-sans">
+    <nav
+      class="sticky top-0 z-50 bg-white border-b border-slate-200 py-4 px-6 shadow-sm"
+    >
+      <div class="max-w-6xl mx-auto flex justify-between items-center">
+        <span class="text-xl font-bold tracking-tight text-blue-900 uppercase"
+          >Anil Kumar Myathri</span
+        >
+
+        <div class="hidden md:flex space-x-8 font-medium">
+          <a href="#about" class="hover:text-blue-600 transition">
+            <span lang="en">Who am I?</span><span lang="de">Über mich</span>
+          </a>
+          <a href="#vision" class="hover:text-blue-600 transition">
+            <span lang="en">Why Vote?</span><span lang="de">Warum wählen?</span>
+          </a>
+          <a
+            href="#voting-procedure"
+            class="hover:text-blue-600 transition font-bold text-blue-700"
+          >
+            <span lang="en">How to Vote</span
+            ><span lang="de">Wahlanleitung</span>
+          </a>
+        </div>
+
+        <div class="flex rounded-lg overflow-hidden">
+          <button
+            onclick="setLanguage('en')"
+            id="btn-en"
+            class="lang-btn active px-3 py-1 text-xs font-bold"
+          >
+            EN
+          </button>
+          <button
+            onclick="setLanguage('de')"
+            id="btn-de"
+            class="lang-btn px-3 py-1 text-xs font-bold"
+          >
+            DE
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-gradient text-white py-20 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6">
+          <span lang="en">Representation. Participation. Integration.</span>
+          <span lang="de">Repräsentation. Teilhabe. Integration.</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-blue-100 mb-8 max-w-2xl mx-auto">
+          <span lang="en"
+            >Standing for the Municipal Foreigners Advisory Council (KAV) to
+            make <strong>'Unity in Diversity'</strong> our reality.</span
+          >
+          <span lang="de"
+            >Kandidatur für den Kommunalen Ausländerbeirat (KAV), um
+            <strong>„Einheit in der Vielfalt“</strong> Wirklichkeit werden zu
+            lassen.</span
+          >
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a
+            href="#voting-procedure"
+            class="bg-amber-400 text-blue-900 hover:bg-amber-300 px-8 py-3 rounded-lg font-bold transition text-lg shadow-lg"
+          >
+            <span lang="en">Vote by Post Now</span
+            ><span lang="de">Jetzt per Briefwahl wählen</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section id="voting-procedure" class="bg-white py-20 px-6 border-b">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+            <span lang="en">Brief Voting Procedure</span
+            ><span lang="de">Kurze Wahlanleitung</span>
+          </h2>
+          <p class="text-lg text-slate-600 italic">
+            <span lang="en"
+              >A brief voting procedure is explained below...</span
+            >
+            <span lang="de"
+              >Ein kurzer Überblick über das Wahlverfahren...</span
+            >
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="step-card p-8 rounded-3xl bg-slate-50 border-2 border-slate-100 shadow-sm"
+          >
+            <div class="text-blue-600 font-black text-4xl mb-4">01</div>
+            <h3 class="text-xl font-bold mb-3 text-blue-900">
+              <span lang="en">Apply for Postal Vote</span
+              ><span lang="de">Briefwahl beantragen</span>
+            </h3>
+            <p class="text-slate-600 mb-6 text-sm leading-relaxed">
+              <span lang="en"
+                >Postal Voting application started already on
+                <strong>26.01.2026 - 10.03.2026</strong>. Use the link
+                below:</span
+              >
+              <span lang="de"
+                >Die Briefwahl kann bereits vom
+                <strong>26.01.2026 bis 10.03.2026</strong> beantragt werden.
+                Nutzen Sie diesen Link:</span
+              >
+            </p>
+            <a
+              href="https://wahlschein.ekom21.de/IWS/start.do?mb=6412000"
+              target="_blank"
+              class="inline-block bg-blue-900 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-blue-800 transition"
+              >Apply / Beantragen →</a
+            >
+          </div>
+
+          <div
+            class="step-card p-8 rounded-3xl bg-slate-50 border-2 border-slate-100 shadow-sm"
+          >
+            <div class="text-blue-600 font-black text-4xl mb-4">02</div>
+            <h3 class="text-xl font-bold mb-3 text-blue-900">
+              <span lang="en">The Ballot</span
+              ><span lang="de">Der Stimmzettel</span>
+            </h3>
+            <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+              <span lang="en"
+                >Search for the list:
+                <strong>KAV [ Listenplatz 11 ]</strong></span
+              >
+              <span lang="de"
+                >Suchen Sie nach der Liste:
+                <strong>KAV [ Listenplatz 11 ]</strong></span
+              >
+            </p>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-center gap-2">
+                <span
+                  class="w-6 h-6 rounded-full border-2 border-blue-900 flex items-center justify-center font-bold text-blue-900 text-xs"
+                  >X</span
+                >
+                <span
+                  ><strong>Global Unity in Germany</strong> <br /><small
+                    >(One Circle on Party / Ein Kreuz bei der Partei)</small
+                  ></span
+                >
+              </li>
+              <li class="flex items-center gap-2 pt-2 border-t">
+                <span class="flex gap-1">
+                  <span
+                    class="w-5 h-5 rounded-full border border-blue-900 flex items-center justify-center text-[10px] font-bold text-blue-900"
+                    >X</span
+                  >
+                  <span
+                    class="w-5 h-5 rounded-full border border-blue-900 flex items-center justify-center text-[10px] font-bold text-blue-900"
+                    >X</span
+                  >
+                  <span
+                    class="w-5 h-5 rounded-full border border-blue-900 flex items-center justify-center text-[10px] font-bold text-blue-900"
+                    >X</span
+                  >
+                </span>
+                <span
+                  ><strong>Anil Kumar Myathri</strong> <br /><small
+                    >(Three circles on candidate / Drei Kreuze beim
+                    Kandidaten)</small
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="step-card p-8 rounded-3xl bg-slate-50 border-2 border-slate-100 shadow-sm"
+          >
+            <div class="text-blue-600 font-black text-4xl mb-4">03</div>
+            <h3 class="text-xl font-bold mb-3 text-blue-900">
+              <span lang="en">Mail It Back</span><span lang="de">Absenden</span>
+            </h3>
+            <p class="text-slate-600 mb-4 text-sm leading-relaxed">
+              <span lang="en"
+                >Sign the <em>Wahlschein</em>, put documents in the
+                <strong>Red Envelope</strong>.</span
+              >
+              <span lang="de"
+                >Wahlschein unterschreiben, Dokumente in den
+                <strong>roten Umschlag</strong> legen.</span
+              >
+            </p>
+            <div
+              class="bg-red-500 text-white p-3 rounded-xl text-xs font-bold text-center uppercase"
+            >
+              <span lang="en">Drop at nearest DHL Post Box</span>
+              <span lang="de">Abgabe bei der Post / Briefkasten</span>
+            </div>
+            <p class="mt-4 text-[10px] text-slate-400 italic text-center">
+              <span lang="en">Stamp is not required - completely free!</span>
+              <span lang="de"
+                >Keine Briefmarke erforderlich - völlig kostenlos!</span
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-5xl mx-auto py-20 px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div
+          class="bg-blue-900 aspect-square rounded-2xl overflow-hidden shadow-2xl flex items-center justify-center"
+        >
+          <img
+            src="images/anil.jpeg"
+            alt="Anil Kumar Myathri"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div>
+          <h2
+            class="text-blue-900 text-sm font-bold uppercase tracking-widest mb-2"
+          >
+            <span lang="en">Who am I?</span><span lang="de">Über mich</span>
+          </h2>
+          <h3 class="text-3xl font-bold mb-6 italic">
+            <span lang="en"
+              >"Bridging Cultures through Professional Experience"</span
+            >
+            <span lang="de"
+              >„Kulturen durch berufliche Erfahrung verbinden“</span
+            >
+          </h3>
+          <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+            <span lang="en"
+              >With over 15 years in IT Consulting (SAP), I bring a
+              problem-solving mindset and fluency in English, German, and
+              multiple Indian languages to be your voice. I have lived and
+              understand both the cultural background of India and the lifestyle
+              in Germany.</span
+            >
+            <span lang="de"
+              >Mit über 15 Jahren Erfahrung in der IT-Beratung (SAP) bringe ich
+              eine lösungsorientierte Denkweise und fließende Sprachkenntnisse
+              in Englisch, Deutsch und mehreren indischen Sprachen mit. Ich lebe
+              hier und verstehe sowohl den kulturellen Hintergrund Indiens als
+              auch den Lebensstil in Deutschland.</span
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision" class="bg-slate-100 py-20 px-6">
+      <div class="max-w-4xl mx-auto">
+        <h2
+          class="text-center text-3xl md:text-4xl font-bold mb-12 text-blue-900"
+        >
+          <span lang="en">Why am I Running?</span
+          ><span lang="de">Warum kandidiere ich?</span>
+        </h2>
+
+        <div class="space-y-6">
+          <div
+            class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-600"
+          >
+            <h4 class="text-xl font-bold text-blue-900 mb-3">
+              <span lang="en">Understanding Initial Challenges</span
+              ><span lang="de">Anfängliche Herausforderungen verstehen</span>
+            </h4>
+            <p class="text-slate-600 leading-relaxed">
+              <span lang="en"
+                >I know the pain as soon as one lands—the challenges that aren't
+                always visible to the local municipality. My goal is to ensure
+                that the voice of the international community is heard and acted
+                upon.</span
+              >
+              <span lang="de"
+                >Ich kenne die Schwierigkeiten direkt nach der Ankunft –
+                Herausforderungen, die für die lokale Verwaltung nicht immer
+                sichtbar sind. Mein Ziel ist es, sicherzustellen, dass die
+                Stimme der internationalen Gemeinschaft gehört wird und Taten
+                folgen.</span
+              >
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+              <h4 class="font-bold text-blue-900 mb-3">
+                <span lang="en">Housing & Insurance</span
+                ><span lang="de">Wohnen & Versicherungen</span>
+              </h4>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <span lang="en"
+                  >Simplifying the hurdles of finding accommodation and
+                  navigating the German insurance and health systems for new
+                  arrivals.</span
+                >
+                <span lang="de"
+                  >Vereinfachung der Hürden bei der Wohnungssuche und
+                  Unterstützung beim deutschen Versicherungs- und
+                  Gesundheitssystem für Neuankömmlinge.</span
+                >
+              </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+              <h4 class="font-bold text-blue-900 mb-3">
+                <span lang="en">Driving License & Mobility</span
+                ><span lang="de">Führerschein & Mobilität</span>
+              </h4>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                <span lang="en"
+                  >Providing better guidance on the conversion of foreign
+                  licenses and improving accessibility to local transport
+                  information.</span
+                >
+                <span lang="de"
+                  >Bessere Beratung bei der Umschreibung ausländischer
+                  Führerscheine und Verbesserung des Zugangs zu Informationen
+                  über den lokalen Nahverkehr.</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 text-center bg-blue-900 text-white px-6">
+      <h2 class="text-3xl font-bold mb-6">
+        <span lang="en">Kindly Vote and Support</span>
+        <span lang="de">Bitte wählen und unterstützen Sie mich</span>
+      </h2>
+      <p class="text-blue-200 max-w-xl mx-auto mb-8">
+        <span lang="en"
+          >Every vote counts towards building a more inclusive and
+          representative community.</span
+        >
+        <span lang="de"
+          >Jede Stimme zählt für den Aufbau einer inklusiveren und
+          repräsentativeren Gemeinschaft.</span
+        >
+      </p>
+      <p class="text-sm opacity-60 italic">
+        © 2026 Campaign for Anil Kumar Myathri | KAV Election
+      </p>
+    </section>
+
+    <script>
+      function setLanguage(lang) {
+        if (lang === "de") {
+          document.body.classList.add("lang-de");
+          document.getElementById("btn-de").classList.add("active");
+          document.getElementById("btn-en").classList.remove("active");
+        } else {
+          document.body.classList.remove("lang-de");
+          document.getElementById("btn-en").classList.add("active");
+          document.getElementById("btn-de").classList.remove("active");
+        }
+      }
+    </script>
+  </body>
+</html>
